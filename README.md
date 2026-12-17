@@ -1,1 +1,0 @@
-# qt-lab15-validation-demo
